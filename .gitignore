@@ -1,0 +1,35 @@
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.chart*/
+
+# Datasets may contain restricted observations; explicitly review before sharing
+01_planning/datasets/*
+
+# Recordings, transcripts, edit notes, generated media and local reports
+03_recording/
+04_post_production/transcripts/
+04_post_production/edit_decisions/
+04_post_production/subtitles/
+04_post_production/previews/
+04_post_production/logs/
+05_final_output/
+*.mkv
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.srt
+*.vtt
+*.gguf
+*.bin
+$*.pptx
+tmp/*
+01_planning/slides/~*.pptx
